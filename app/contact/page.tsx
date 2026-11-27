@@ -48,9 +48,9 @@ export default function ContactPage() {
           </h1>
           <p>
             Iedere samenwerking begint met begrijpen wat een organisatie wil bereiken.
-            Daarom praten we liever eerst over jouw ambities, uitdagingen en bedrijfsprocessen
+            Daarom praten we liever over jouw ambities, uitdagingen en bedrijfsprocessen
             dan over technische specificaties, ontwikkeluren of projectbudgetten.
-            Samen onderzoeken we waar technologie daadwerkelijk waarde kan toevoegen.
+            Samen onderzoeken we waar technologie daadwerkelijk waarde kan toevoegen en dat bepaalt ons verdienmodel.
           </p>
           <div className="page-hero-meta">
             <span>VERTEL ONS WAT JE WILT BEREIKEN</span>
