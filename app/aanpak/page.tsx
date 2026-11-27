@@ -32,8 +32,8 @@ const approachSteps = [
   {
     number: "04",
     index: "VALIDATE",
-    title: "Controleer en valideer",
-    subtitle: "Bewijs het maar.",
+    title: "Bewijs het maar",
+    subtitle: "Controleer en valideer.",
     text: "Samen toetsen we de functionaliteit, gebruikservaring en gerealiseerde bedrijfswaarde. We luisteren naar feedback, verbeteren waar nodig en zorgen dat de applicatie aansluit op de dagelijkse praktijk van jouw organisatie.",
   },
   {
