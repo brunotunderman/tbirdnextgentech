@@ -10,19 +10,29 @@ export const metadata: Metadata = {
 
 const principles = [
   {
-    index: "01 / VEILIGHEID",
-    title: "Ontworpen met vertrouwen als uitgangspunt",
-    text: "Een moderne applicatie vraagt om meer dan een goed werkende interface. Door presentatie, bedrijfslogica, gegevens en netwerkbeveiliging van elkaar te scheiden, beperken we onnodige toegang en houden we verantwoordelijkheden helder.",
+    index: "01 / VALUE-BASED PRICING",
+    title: "Value-Based Pricing",
+    text: "De bedrijfswaarde van software staat centraal, niet het aantal gewerkte uren.",
   },
   {
-    index: "02 / SNELHEID",
-    title: "Korte lijnen van idee naar oplossing",
-    text: "Met herbruikbare componenten en een modulaire basis kunnen we gericht bouwen en sneller waarde opleveren. Zo gaat minder tijd verloren aan opnieuw uitvinden en kan meer aandacht naar wat de gebruiker echt nodig heeft.",
+    index: "02 / AI",
+    title: "AI-Powered Development",
+    text: "We gebruiken AI om slimmer te ontwikkelen en meer aandacht te besteden aan wat daadwerkelijk waarde toevoegt.",
   },
   {
-    index: "03 / EENVOUD",
-    title: "Software die ook morgen werkbaar blijft",
-    text: "Een oplossing moet niet alleen snel live kunnen, maar ook makkelijk te beheren en aan te passen zijn. Duidelijke grenzen tussen onderdelen maken onderhoud, uitbreiding en doorontwikkeling overzichtelijker.",
+    index: "03 / SECURITY",
+    title: "Security by Design",
+    text: "We integreren beveiliging vanaf het eerste ontwerp in onze applicaties.",
+  },
+  {
+    index: "04 / INNOVATIE",
+    title: "Continuous Innovation",
+    text: "Een applicatie is niet klaar wanneer deze live gaat. Ze ontwikkelt zich mee met de behoeften van de organisatie.",
+  },
+  {
+    index: "05 / PARTNERSHIP",
+    title: "Partnership by Design",
+    text: "Wij geloven dat de beste resultaten ontstaan vanuit vertrouwen, transparantie en gedeelde ambities.",
   },
 ];
 
@@ -100,17 +110,19 @@ export default function AboutPage() {
         <div className="container page-hero-content">
           <span className="eyebrow"><span className="status-dot" /> OVER TBIRD NEXTGENTECH</span>
           <h1>
-            Technologie met
+            Wij geloven dat software bouwen
             <br />
-            <span>ambitie én richting</span>
+            <span>beter kan.</span>
           </h1>
           <p>
-            Wij zijn een startup met een heldere missie: innovatieve IT
-            oplossingen bouwen die krachtig zijn onder de motorkap en eenvoudig
-            voelen in gebruik, en tegelijk snel zijn aan te passen zonder enorme beheerkosten.
+            Wij zijn Tbird NextGenTech. Een technologieonderneming met een duidelijke overtuiging:
+            softwareontwikkeling kan slimmer, sneller, toegankelijker en eerlijker.
+            We combineren jarenlange ervaring in enterprise-technologie met de mogelijkheden van
+            moderne softwarearchitectuur en artificial intelligence.
+            Niet omdat technologie het doel is, maar omdat technologie organisaties vooruit moet helpen.
           </p>
           <div className="page-hero-meta">
-            <span>GEBOUWD VOOR VOORUITGANG</span>
+            <span>MODERNE TECHNOLOGIE. CONCRETE WAARDE.</span>
             <span aria-hidden="true">✳</span>
             <span>TBIRD NEXTGENTECH BV</span>
           </div>
@@ -120,28 +132,55 @@ export default function AboutPage() {
       <section className="about-intro section-pad">
         <div className="container about-intro-grid">
           <div className="about-statement">
-            <span className="eyebrow eyebrow-dark">WAAR WE IN GELOVEN</span>
+            <span className="eyebrow eyebrow-dark">ONZE MISSIE</span>
             <h2 className="section-title">
-              Vernieuwing moet
+              De traditionele softwaremarkt
               <br />
-              <span>haalbaar voelen</span>
+              <span>uitdagen.</span>
             </h2>
           </div>
           <div className="about-body">
             <p className="lead">
-              Digitale ideeën verdienen een betere route naar de markt.
+              Decennialang moesten organisaties kiezen tussen kostbare maatwerkontwikkeling en
+              standaardsoftware die niet volledig aansloot op hun behoeften.
             </p>
             <p>
-              Tbird NextGenTech BV is opgericht om een alternatief te bieden
-              voor traditionele automatisering: moderne, veilige technologie
-              met een korte time to market, zonder onnodige beheerlast of
-              onvoorspelbare complexiteit.
+              Wij geloven dat die keuze niet langer vanzelfsprekend hoeft te zijn.
             </p>
             <p>
-              Ons doel is helder: oplossingen maken die eenvoudig zijn aan te
-              passen, meegroeien met de organisatie tegen minimale kosten van eigendom, 
-              implementatie en beheer.
+              AI-ondersteunde softwareontwikkeling en moderne architectuur maken het mogelijk om
+              gerichte applicaties te ontwikkelen die aansluiten op de organisatie, in plaats van andersom.
             </p>
+            <p>
+              Onze missie is om die mogelijkheden beschikbaar te maken voor organisaties die willen vernieuwen.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section className="intro-section section-pad">
+        <div className="container intro-layout">
+          <div>
+            <span className="eyebrow eyebrow-dark">ONZE FILOSOFIE</span>
+            <h2 className="section-title">
+              Als technologie verandert,
+              <br />
+              <span>moet het verdienmodel ook veranderen.</span>
+            </h2>
+          </div>
+          <div className="intro-text">
+            <p>
+              Artificial intelligence verandert fundamenteel hoe software wordt ontwikkeld.
+              Waarom zou de manier waarop software wordt geprijsd dan hetzelfde blijven?
+            </p>
+            <p>
+              Wij geloven niet in een verdienmodel waarin meer ontwikkeluren automatisch meer omzet betekenen.
+            </p>
+            <p>
+              Met ons value-based pricing model staat de toegevoegde waarde voor de klant centraal.
+              We hebben daarmee een gezamenlijk belang: zo efficiënt mogelijk de best passende oplossing realiseren.
+            </p>
+            <p><strong>We price value, not hours.</strong></p>
           </div>
         </div>
       </section>
@@ -150,17 +189,17 @@ export default function AboutPage() {
         <div className="container">
           <div className="section-heading-row">
             <div>
-              <span className="eyebrow eyebrow-dark">DE MENSEN ACHTER DE TECHNOLOGIE</span>
+              <span className="eyebrow eyebrow-dark">DE MENSEN ACHTER TBIRD</span>
               <h2 className="section-title">
-                Ervaring die
+                Ervaring ontmoet
                 <br />
-                <span>ideeën verder brengt</span>
+                <span>ondernemerschap.</span>
               </h2>
             </div>
             <p className="section-heading-note">
-              Een mix van IT, operations en commerciële ervaring helpt ons
-              technologie te verbinden aan wat organisaties en gebruikers
-              werkelijk nodig hebben. Het kan écht anders!
+              Tbird NextGenTech brengt ervaring in technologie, commercie, operations en
+              ondernemerschap samen. We delen dezelfde ambitie: moderne technologie vertalen
+              naar concrete oplossingen die organisaties daadwerkelijk verder helpen.
             </p>
           </div>
           <div className="team-grid">
@@ -193,16 +232,16 @@ export default function AboutPage() {
         <div className="container">
           <div className="section-heading-row">
             <div>
-              <span className="eyebrow eyebrow-dark">HOE WE BOUWEN</span>
+              <span className="eyebrow eyebrow-dark">ONZE OVERTUIGINGEN</span>
               <h2 className="section-title">
-                Klein beginnen
+                Vijf principes.
                 <br />
-                <span>Slim doorgroeien</span>
+                <span>Eén visie.</span>
               </h2>
             </div>
             <p className="section-heading-note">
-              Technologie werkt pas echt als ze mensen en organisaties helpt vooruit te komen. Onze visie is gericht op het maken van maatwerk als tegenhanger van de standaard software van de afgelopen decennia. Daar waar standaard software veel ongewenste functionaliteit biedt, waar wel voor betaald moet worden, richten wij ons op het leveren van oplossingen zonder overbodige ballast.
-              
+              We geloven in korte lijnen, open communicatie en persoonlijke betrokkenheid.
+              Onze klanten zijn geen projectnummers, maar partners met wie we samen iets willen bereiken.
             </p>
           </div>
           <div className="principle-list">
@@ -281,17 +320,21 @@ export default function AboutPage() {
       <section className="closing-section">
         <div className="container closing-layout">
           <div>
-            <span className="eyebrow eyebrow-dark">VAN UITDAGING NAAR OPLOSSING</span>
+            <span className="eyebrow eyebrow-dark">DE VOLGENDE GENERATIE SOFTWARE</span>
             <h2 className="section-title">
-              Laten we samen
+              De toekomst
               <br />
-              iets <span>vooruitstrevends bouwen</span>
+              bouwen we <span>samen.</span>
             </h2>
           </div>
           <div className="closing-action">
-            <p>Een nieuw product, een slimmer proces of een bestaande applicatie die klaar is voor de volgende stap?</p>
+            <p>
+              Wij willen niet simpelweg een andere softwareleverancier zijn. We willen laten zien
+              dat softwareontwikkeling fundamenteel anders georganiseerd kan worden.
+              Slimmer. Eerlijker. Meer gericht op waarde.
+            </p>
             <Link className="button button-primary" href="/contact">
-              Neem contact op <span aria-hidden="true">↗</span>
+              Maak kennis met Tbird <span aria-hidden="true">→</span>
             </Link>
           </div>
         </div>

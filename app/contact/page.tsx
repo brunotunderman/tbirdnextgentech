@@ -4,27 +4,33 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Neem contact op met Tbird NextGenTech over een idee, samenwerking of moderne SaaS-oplossing.",
+    "Plan een kennismaking met Tbird NextGenTech en bespreek hoe technologie waarde kan toevoegen aan jouw organisatie.",
 };
 
 const topics = [
   {
     number: "01",
-    title: "Een nieuw idee",
-    text: "Verken de mogelijkheden voor een nieuw digitaal product of SaaS-platform.",
-    subject: "Idee voor een nieuw digitaal product",
+    title: "Een nieuw digitaal product",
+    text: "Van eerste idee naar een schaalbare applicatie.",
+    subject: "Nieuw digitaal product",
   },
   {
     number: "02",
-    title: "Samenwerking",
-    text: "Bespreek hoe onze technologie en expertise kunnen aansluiten op jouw plannen.",
-    subject: "Samenwerking met Tbird NextGenTech",
+    title: "Een slimmer bedrijfsproces",
+    text: "Verminder handmatige werkzaamheden en maak processen eenvoudiger met software die aansluit op jouw organisatie.",
+    subject: "Slimmer bedrijfsproces",
   },
   {
     number: "03",
-    title: "Vraag over onze aanpak",
-    text: "Meer weten over onze architectuur, snelheid van ontwikkelen of manier van werken?",
-    subject: "Vraag over Tbird NextGenTech",
+    title: "Een bestaande applicatie vernieuwen",
+    text: "Ontdek hoe moderne technologie bestaande oplossingen kan verbeteren of vervangen.",
+    subject: "Applicatie vernieuwen",
+  },
+  {
+    number: "04",
+    title: "Een technologisch partnership",
+    text: "Zoek je een partner die niet alleen software ontwikkelt, maar ook meedenkt over de toekomst van jouw organisatie?",
+    subject: "Technologisch partnership",
   },
 ];
 
@@ -34,15 +40,17 @@ export default function ContactPage() {
       <section className="page-hero contact-hero">
         <div aria-hidden="true" className="hero-grid" />
         <div className="container page-hero-content">
-          <span className="eyebrow"><span className="status-dot" /> LATEN WE KENNISMAKEN</span>
+          <span className="eyebrow"><span className="status-dot" /> LET&apos;S TALK ABOUT VALUE</span>
           <h1>
-            Goed idee?
+            Een goed idee verdient
             <br />
-            <span>We denken graag met je mee</span>
+            <span>meer dan een offerte.</span>
           </h1>
           <p>
-            Of je nu een eerste idee wilt verkennen, een vraag hebt over onze
-            oplossingen of samen wilt bouwen: we horen graag van je.
+            Iedere samenwerking begint met begrijpen wat een organisatie wil bereiken.
+            Daarom praten we liever eerst over jouw ambities, uitdagingen en bedrijfsprocessen
+            dan over technische specificaties, ontwikkeluren of projectbudgetten.
+            Samen onderzoeken we waar technologie daadwerkelijk waarde kan toevoegen.
           </p>
           <div className="page-hero-meta">
             <span>VERTEL ONS WAT JE WILT BEREIKEN</span>
@@ -57,14 +65,12 @@ export default function ContactPage() {
           <div className="contact-intro">
             <span className="eyebrow eyebrow-dark">WAAR KUNNEN WE JE MEE HELPEN?</span>
             <h2 className="section-title">
-              Begin met een
+              Waar kunnen we
               <br />
-              <span>goed gesprek</span>
+              <span>jou bij helpen?</span>
             </h2>
             <p>
-              Geef in je bericht kort aan waar je aan werkt en wat je wilt
-              bereiken. Dan kunnen we gericht reageren en samen kijken welke
-              volgende stap past.
+              Vertel ons waar je vandaag tegenaan loopt en welke mogelijkheden je voor de toekomst ziet.
             </p>
             <a
               className="contact-email"
@@ -106,9 +112,19 @@ export default function ContactPage() {
 
       <section className="contact-bottom">
         <div className="container contact-bottom-inner">
-          <div><span className="eyebrow">SAMENWERKEN AAN WAT HIERNA KOMT</span><h2>Laten we het verschil maken</h2></div>
+          <div>
+            <span className="eyebrow">GEEN VERKOOPPRAATJE. GEWOON EEN GOED GESPREK.</span>
+            <h2>Geen verkooppraatje. Gewoon een goed gesprek.</h2>
+          </div>
           <span className="contact-bottom-mark" aria-hidden="true">✳</span>
-          <p>Van eerste vraag tot werkende oplossing: zet de volgende stap wanneer jij er klaar voor bent.</p>
+          <p>
+            Vertel ons wat je wilt bereiken. Wij denken graag met je mee over de mogelijkheden,
+            de bedrijfswaarde en een passende samenwerking.
+            <br />
+            <a href="mailto:info@tbirdnextgentech.com?subject=Kennismaking%20met%20Tbird%20NextGenTech">
+              <strong>Plan een kennismaking →</strong>
+            </a>
+          </p>
         </div>
       </section>
     </>

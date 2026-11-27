@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     template: "%s | Tbird NextGenTech",
   },
   description:
-    "Tbird NextGenTech bouwt veilige, schaalbare SaaS-oplossingen met een korte time to market en een lage totale eigendomskost.",
+    "Tbird NextGenTech ontwikkelt veilige, innovatieve en schaalbare applicaties met AI-ondersteunde softwareontwikkeling en value-based pricing.",
 };
 
 export default function RootLayout({
@@ -45,6 +45,7 @@ export default function RootLayout({
               <span className="footer-label">Ontdek</span>
               <Link href="/">Home</Link>
               <Link href="/about">Over ons</Link>
+              <Link href="/aanpak">Onze aanpak</Link>
               <Link href="/contact">Contact</Link>
             </div>
             <div className="footer-column">

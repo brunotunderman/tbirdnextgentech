@@ -3,23 +3,23 @@ import Link from "next/link";
 const benefits = [
   {
     number: "01",
-    title: "Sneller van idee naar impact",
-    text: "Herbruikbare bouwblokken en slimme ontwikkelprocessen verkorten de weg van eerste concept naar een werkende oplossing.",
+    title: "Van idee naar impact",
+    text: "Met AI-ondersteunde ontwikkeling en herbruikbare technologie verkorten we de tijd tussen een goed idee en een werkende applicatie.",
   },
   {
     number: "02",
-    title: "Veiligheid in de basis",
-    text: "Een afgeschermde backend, gecontroleerde API’s en een gescheiden gegevenslaag beperken onnodige blootstelling.",
+    title: "Veiligheid vanaf het eerste ontwerp",
+    text: "Onze architectuur is ontworpen rondom beveiliging, gecontroleerde toegang en bescherming van gegevens. Veiligheid is geen toevoeging achteraf.",
   },
   {
     number: "03",
-    title: "Eenvoudig aanpasbaar",
-    text: "Een modulaire opzet maakt het overzichtelijk om functionaliteit te beheren, te verbeteren en mee te laten groeien.",
+    title: "Software die met je meegroeit",
+    text: "Dankzij onze modulaire architectuur kunnen applicaties worden aangepast en uitgebreid wanneer jouw organisatie daar behoefte aan heeft.",
   },
   {
     number: "04",
-    title: "Lagere totale kosten",
-    text: "Efficiënt ontwikkelen en gericht beheren helpen de totale eigendomskosten laag te houden, zonder in te leveren op kwaliteit.",
+    title: "Een partner, geen urenleverancier",
+    text: "Wij nemen verantwoordelijkheid voor technische beheer, onderhoud en verdere ontwikkeling van jouw applicatie.",
   },
 ];
 
@@ -62,20 +62,23 @@ export default function Home() {
         <div aria-hidden="true" className="hero-glow" />
         <div className="container hero-layout">
           <div className="hero-copy">
-            <span className="eyebrow"><span className="status-dot" /> SOFTWARE VOOR DE VOLGENDE STAP</span>
+            <span className="eyebrow"><span className="status-dot" /> THE NEXT GENERATION OF SOFTWARE DEVELOPMENT</span>
             <h1>
-              Innovatie die je
+              We price value,
               <br />
-              <span>verder brengt</span>
+              <span>not hours.</span>
             </h1>
             <p className="hero-description">
-              We bouwen veilige, flexibele SaaS-oplossingen die ideeën sneller
-              werkelijkheid maken. Slim ontworpen, eenvoudig te beheren en
-              klaar om mee te groeien.
+              Software die werkt voor jouw organisatie. Niet andersom.
+              <br />
+              Bij Tbird NextGenTech ontwikkelen we veilige, innovatieve en schaalbare
+              applicaties die aansluiten op wat jouw organisatie écht nodig heeft.
+              Met AI-ondersteunde softwareontwikkeling, moderne technologie en een eerlijk
+              prijsmodel maken we digitale innovatie toegankelijker.
             </p>
             <div className="hero-actions">
               <Link className="button button-primary" href="/contact">
-                Ontdek wat mogelijk is <span aria-hidden="true">↗</span>
+                Ontdek wat mogelijk is <span aria-hidden="true">→</span>
               </Link>
               <a className="text-link" href="#architectuur">
                 Bekijk onze architectuur <span aria-hidden="true">↓</span>
@@ -83,7 +86,7 @@ export default function Home() {
             </div>
             <div className="hero-proof">
               <span className="proof-icon" aria-hidden="true">✳</span>
-              <span>Gebouwd voor snelheid, veiligheid en schaalbaarheid</span>
+              <span>Geen traditioneel uurtje-factuurtje. Wel maximale focus op toegevoegde waarde.</span>
             </div>
           </div>
           <div aria-label="Illustratie van een gelaagde softwarearchitectuur" className="hero-visual">
@@ -130,25 +133,59 @@ export default function Home() {
           <div>
             <span className="eyebrow eyebrow-dark">WAAROM TBIRD NEXTGENTECH</span>
             <h2 className="section-title">
-              Goede software maakt
+              Een nieuwe generatie software.
               <br />
-              <span>complexiteit eenvoudig</span>
+              <span>Een nieuwe manier van samenwerken.</span>
             </h2>
           </div>
           <div className="intro-text">
             <p>
-              Veel organisaties willen vooruit, maar traditionele
-              softwareontwikkeling maakt vernieuwen vaak traag en kostbaar.
-              Tbird NextGenTech BV is gestart om dat anders te doen.
+              Traditionele softwareontwikkeling is vaak kostbaar, tijdrovend en onnodig complex.
+              Standaardsoftware biedt bovendien regelmatig functionaliteiten waarvoor organisaties
+              betalen, maar die zij nauwelijks gebruiken.
             </p>
             <p>
-              Met moderne architectuur, een strak ontwerp en herbruikbare componenten maken we
-              software op basis van AI accellerators die snel inzetbaar is, prettig om mee te werken en haalbaar om te beheren.
-              Zo kunnen organisaties innoveren zonder onnodige complexiteit en kosten.
+              Wij geloven dat het anders kan.
             </p>
-            <Link className="inline-link" href="/about">
-              Leer ons kennen <span aria-hidden="true">→</span>
-            </Link>
+            <p>
+              Met moderne technologie, AI en herbruikbare softwarecomponenten ontwikkelen we
+              applicaties rondom de specifieke behoeften van jouw organisatie. Zonder overbodige
+              functionaliteit, onnodige complexiteit of een verdienmodel dat draait om zoveel
+              mogelijk declarabele uren.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section className="intro-section section-pad" id="value-based-pricing">
+        <div className="container intro-layout">
+          <div>
+            <span className="eyebrow eyebrow-dark">VALUE-BASED PRICING</span>
+            <h2 className="section-title">
+              Betaal voor wat software oplevert.
+              <br />
+              <span>Niet voor hoeveel tijd het kost.</span>
+            </h2>
+          </div>
+          <div className="intro-text">
+            <p>
+              Waarom zou je meer betalen wanneer softwareontwikkeling langer duurt?
+            </p>
+            <p>
+              Bij Tbird NextGenTech geloven we dat de prijs van software gebaseerd moet zijn op
+              de waarde die deze voor jouw organisatie vertegenwoordigt.
+            </p>
+            <p>
+              Samen bepalen we welke bedrijfswaarde we willen realiseren en welke investering
+              daarbij past. Ons commerciële model stimuleert ons om slimmer, sneller en
+              efficiënter te ontwikkelen.
+            </p>
+            <p>
+              Want als wij efficiënter werken, moet ook onze klant daarvan profiteren.
+            </p>
+            <p>
+              <strong>Jouw succes is de basis van ons verdienmodel.</strong>
+            </p>
           </div>
         </div>
       </section>
@@ -159,15 +196,12 @@ export default function Home() {
             <div>
               <span className="eyebrow eyebrow-dark">EEN SLIMMERE MANIER VAN BOUWEN</span>
               <h2 className="section-title">
-                Minder frictie
+                Technologie die
                 <br />
-                <span>Meer vooruitgang</span>
+                <span>het verschil maakt.</span>
               </h2>
             </div>
-            <p className="section-heading-note">
-              Van eerste versie tot doorontwikkeling: onze aanpak is gericht op
-              tastbare waarde, met een solide fundament voor later.
-            </p>
+            <p className="section-heading-note" />
           </div>
           <div className="benefit-grid">
             {benefits.map((benefit) => (
@@ -188,24 +222,25 @@ export default function Home() {
         <div aria-hidden="true" className="architecture-glow" />
         <div className="container architecture-layout">
           <div className="architecture-copy">
-            <span className="eyebrow"><span className="status-dot" /> VEILIGHEID IS GEEN EXTRA LAAGJE</span>
+            <span className="eyebrow"><span className="status-dot" /> SECURITY BY DESIGN</span>
             <h2 className="section-title">
-              Sterk door
+              Krachtig onder de motorkap.
               <br />
-              <span>slimme scheiding</span>
+              <span>Eenvoudig in gebruik.</span>
             </h2>
             <p>
-              Onze meerlaagsarchitectuur geeft elk onderdeel een duidelijke
-              verantwoordelijkheid. De interface staat niet rechtstreeks in
-              verbinding met de database: beveiligde API’s vormen de
-              gecontroleerde schakel.
+              Goede software combineert gebruiksgemak met een solide technisch fundament.
             </p>
+            <p>
+              Onze gelaagde architectuur scheidt presentatie, bedrijfslogica, gegevensopslag
+              en beveiliging. Hierdoor kunnen we applicaties gericht onderhouden, beschermen
+              en verder ontwikkelen.
+            </p>
+            <p><strong>Complexe technologie. Een eenvoudige gebruikerservaring.</strong></p>
             <Link className="button button-outline" href="/about#architectuur">
-              Meer over onze aanpak <span aria-hidden="true">↗</span>
+              Ontdek onze architectuur <span aria-hidden="true">→</span>
             </Link>
-            <span className="architecture-footnote">
-              Gebaseerd op live-productie omgeving https://www.tbirdtrader.com.
-            </span>
+            <span className="architecture-footnote" />
           </div>
           <div className="architecture-diagram">
             <div className="diagram-topline">
@@ -240,17 +275,24 @@ export default function Home() {
       <section className="closing-section">
         <div className="container closing-layout">
           <div>
-            <span className="eyebrow eyebrow-dark">KLAAR OM VOORUIT TE KIJKEN?</span>
+            <span className="eyebrow eyebrow-dark">LET&apos;S BUILD WHAT&apos;S NEXT</span>
             <h2 className="section-title">
-              Jouw volgende idee
+              Wat zou jij veranderen
               <br />
-              verdient <span>een vliegende start</span>
+              als software <span>geen beperking meer was?</span>
             </h2>
           </div>
           <div className="closing-action">
-            <p>Vertel ons waar je naartoe wilt. Dan denken we met je mee over een slimme route.</p>
+            <p>
+              Een nieuw digitaal product, een slimmer bedrijfsproces of een applicatie die
+              eindelijk aansluit op jouw organisatie?
+            </p>
+            <p>
+              Vertel ons wat je wilt bereiken. Samen onderzoeken we hoe technologie daar
+              waarde kan toevoegen.
+            </p>
             <Link className="button button-primary" href="/contact">
-              Start een gesprek <span aria-hidden="true">↗</span>
+              Laten we kennismaken <span aria-hidden="true">→</span>
             </Link>
           </div>
         </div>
